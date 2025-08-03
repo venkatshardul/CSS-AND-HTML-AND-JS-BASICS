@@ -1,0 +1,658 @@
+/* CSS Learning Hub - Complete CSS Basics */
+
+/* ===== RESET & BASE STYLES ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+}
+
+/* ===== TYPOGRAPHY ===== */
+h1, h2, h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+}
+
+h1 {
+    font-size: 2.5rem;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+h2 {
+    font-size: 2rem;
+    border-bottom: 3px solid #3498db;
+    padding-bottom: 0.5rem;
+}
+
+h3 {
+    font-size: 1.3rem;
+    color: #34495e;
+}
+
+/* ===== LAYOUT & STRUCTURE ===== */
+header {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin-bottom: 2rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #35a1a8;
+    margin-top: 0.5rem;
+}
+
+/* Navigation */
+nav {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 1rem;
+    margin-bottom: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #2c3e50;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    background: linear-gradient(45deg, #3498db, #2980b9);
+    color: white;
+}
+
+nav a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Main Content */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+section {
+    margin-bottom: 4rem;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+/* ===== LEARNING CARDS ===== */
+.learning-card {
+    background: #f8f9fa;
+    border: 2px solid #e9ecef;
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    transition: all 0.3s ease;
+}
+
+.learning-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    border-color: #3498db;
+}
+
+/* ===== CSS BASICS EXAMPLES ===== */
+
+/* 1. Selectors & Properties */
+.highlight-text {
+    color: #0b0a09;
+    font-weight: bold;
+    font-size: 1.1rem;
+    text-decoration: underline;
+}
+
+.styled-button {
+    background: linear-gradient(45deg, #3498db, #2980b9);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    margin: 10px 0;
+}
+
+.styled-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* 2. Box Model Demo */
+.box-model-demo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+.margin {
+    background: #f39c12;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.border {
+    background: #e67e22;
+    padding: 15px;
+    border: 3px solid #d35400;
+    border-radius: 8px;
+}
+
+.padding {
+    background: #e74c3c;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.content {
+    background: #c0392b;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 3px;
+    font-weight: bold;
+}
+
+/* 3. Flexbox Demo */
+.flexbox-demo {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: linear-gradient(45deg, #9b59b6, #8e44ad);
+    padding: 2rem;
+    border-radius: 10px;
+    min-height: 150px;
+}
+
+.flex-item {
+    background: white;
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    font-weight: bold;
+    color: #2c3e50;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+
+.flex-item:hover {
+    transform: scale(1.1);
+    background: #ecf0f1;
+}
+
+/* 4. Grid Demo */
+.grid-demo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    padding: 2rem;
+    background: linear-gradient(45deg, #1abc9c, #16a085);
+    border-radius: 10px;
+}
+
+.grid-item {
+    background: white;
+    padding: 2rem;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+    color: #2c3e50;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+
+.grid-item:hover {
+    transform: rotate(5deg);
+    background: #ecf0f1;
+}
+
+/* ===== JAVASCRIPT EXAMPLES ===== */
+.code-example {
+    background: #2c3e50;
+    color: #ecf0f1;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin: 1rem 0;
+}
+
+.code-example pre {
+    background: #34495e;
+    padding: 1rem;
+    border-radius: 5px;
+    overflow-x: auto;
+    margin-bottom: 1rem;
+}
+
+.code-example code {
+    color: #f39c12;
+    font-family: 'Courier New', monospace;
+}
+
+.code-example label {
+    display: block;
+    color: #ecf0f1;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.code-example input {
+    width: 100%;
+    padding: 0.8rem;
+    border: 2px solid #bdc3c7;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+    background: #34495e;
+    color: #ecf0f1;
+}
+
+.output {
+    background: #ecf0f1;
+    color: #2c3e50;
+    padding: 1rem;
+    border-radius: 5px;
+    margin-top: 1rem;
+    border-left: 4px solid #3498db;
+    font-family: 'Courier New', monospace;
+}
+
+/* ===== INTERACTIVE EXAMPLES ===== */
+.interactive-demo {
+    text-align: center;
+    padding: 2rem;
+}
+
+/* Color Changer */
+.color-demo {
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(45deg, #3498db, #2980b9);
+    margin: 0 auto 1rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+
+/* Counter */
+.counter-display {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #2c3e50;
+    margin: 2rem 0;
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.counter-controls {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.counter-controls button {
+    font-size: 1.5rem;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: linear-gradient(45deg, #3498db, #2980b9);
+    color: white;
+    min-width: 60px;
+    height: 60px;
+}
+
+.counter-controls button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Todo List */
+.todo-container {
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.todo-input-group {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    align-items: center;
+}
+
+.todo-input-group label {
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.todo-container input {
+    flex: 1;
+    padding: 0.8rem;
+    border: 2px solid #bdc3c7;
+    border-radius: 5px;
+}
+
+.todo-container button {
+    padding: 0.8rem 1.5rem;
+    background: linear-gradient(45deg, #27ae60, #229954);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.todo-container button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+#todo-list {
+    list-style: none;
+    margin-top: 1rem;
+}
+
+#todo-list li {
+    background: white;
+    padding: 0.8rem;
+    margin: 0.5rem 0;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+#todo-list li:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+#todo-list li button {
+    background: #e74c3c;
+    color: white;
+    border: none;
+    padding: 0.3rem 0.8rem;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 0.8rem;
+}
+
+/* ===== MINI PROJECTS ===== */
+
+/* Calculator */
+.calculator {
+    max-width: 300px;
+    margin: 0 auto;
+    background: #34495e;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+.calc-display {
+    margin-bottom: 1rem;
+}
+
+.calc-display label {
+    display: block;
+    color: white;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.calc-display input {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.5rem;
+    text-align: right;
+    border: none;
+    background: #ecf0f1;
+    border-radius: 5px;
+}
+
+.calc-buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.5rem;
+}
+
+.calc-buttons button {
+    padding: 1rem;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: #95a5a6;
+    color: white;
+}
+
+.calc-buttons button:hover {
+    background: #7f8c8d;
+    transform: scale(1.05);
+}
+
+/* Password Generator */
+.password-generator {
+    max-width: 400px;
+    margin: 0 auto;
+    background: #2c3e50;
+    padding: 2rem;
+    border-radius: 10px;
+    color: white;
+}
+
+.password-display {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    align-items: center;
+}
+
+.password-display label {
+    display: block;
+    color: white;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.password-display input {
+    flex: 1;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 5px;
+    font-family: 'Courier New', monospace;
+}
+
+.password-display button {
+    padding: 0.8rem 1rem;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.password-options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.password-options label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+}
+
+.length-control {
+    margin-bottom: 1rem;
+}
+
+.length-control label {
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.length-control input[type="range"] {
+    width: 100%;
+    margin-top: 0.5rem;
+}
+
+.generate-btn {
+    width: 100%;
+    padding: 1rem;
+    background: linear-gradient(45deg, #27ae60, #229954);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.generate-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.95);
+    margin-top: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 -4px 6px rgba(0,0,0,0.1);
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    main {
+        padding: 0 1rem;
+    }
+    
+    .flexbox-demo {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .grid-demo {
+        grid-template-columns: 1fr;
+    }
+    
+    .counter-controls {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .todo-input-group {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .password-options {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .learning-card {
+        padding: 1rem;
+    }
+    
+    .color-demo {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .counter-display {
+        font-size: 2rem;
+        padding: 1rem;
+    }
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.learning-card {
+    animation: fadeIn 0.6s ease-out;
+}
+
+/* ===== UTILITY CLASSES ===== */
+.text-center {
+    text-align: center;
+}
+
+.mb-1 { margin-bottom: 0.5rem; }
+.mb-2 { margin-bottom: 1rem; }
+.mb-3 { margin-bottom: 1.5rem; }
+
+.p-1 { padding: 0.5rem; }
+.p-2 { padding: 1rem; }
+.p-3 { padding: 1.5rem; }
+
+.rounded {
+    border-radius: 5px;
+}
+
+.shadow {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+} 

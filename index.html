@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript & CSS Learning Hub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>🚀 JavaScript & CSS Learning Hub</h1>
+        <p>Master the basics to build amazing applications!</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#css-basics">CSS Basics</a></li>
+            <li><a href="#js-basics">JavaScript Basics</a></li>
+            <li><a href="#interactive">Interactive Examples</a></li>
+            <li><a href="#projects">Mini Projects</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- CSS Basics Section -->
+        <section id="css-basics">
+            <h2>🎨 CSS Basics</h2>
+            
+            <div class="learning-card">
+                <h3>1. Selectors & Properties</h3>
+                <div class="example-box">
+                    <p class="highlight-text">This text is styled with CSS!</p>
+                    <button class="styled-button">Click me!</button>
+                </div>
+            </div>
+
+            <div class="learning-card">
+                <h3>2. Box Model</h3>
+                <div class="box-model-demo">
+                    <div class="margin">
+                        <div class="border">
+                            <div class="padding">
+                                <div class="content">Content</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="learning-card">
+                <h3>3. Flexbox Layout</h3>
+                <div class="flexbox-demo">
+                    <div class="flex-item">Item 1</div>
+                    <div class="flex-item">Item 2</div>
+                    <div class="flex-item">Item 3</div>
+                </div>
+            </div>
+
+            <div class="learning-card">
+                <h3>4. Grid Layout</h3>
+                <div class="grid-demo">
+                    <div class="grid-item">Grid 1</div>
+                    <div class="grid-item">Grid 2</div>
+                    <div class="grid-item">Grid 3</div>
+                    <div class="grid-item">Grid 4</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- JavaScript Basics Section -->
+        <section id="js-basics">
+            <h2>⚡ JavaScript Basics</h2>
+            
+            <div class="learning-card">
+                <h3>1. Variables & Data Types</h3>
+                <div class="code-example">
+                    <pre><code>let name = "John";
+const age = 25;
+let isStudent = true;
+let hobbies = ["coding", "reading"];</code></pre>
+                    <button onclick="showVariables()">Run Example</button>
+                    <div id="variables-output" class="output"></div>
+                </div>
+            </div>
+
+            <div class="learning-card">
+                <h3>2. Functions</h3>
+                <div class="code-example">
+                    <pre><code>function greet(name) {
+    return `Hello, ${name}!`;
+}</code></pre>
+                    <label for="name-input">Enter your name:</label>
+                    <input type="text" id="name-input" placeholder="Enter your name" aria-label="Name input">
+                    <button onclick="runGreet()">Greet Me!</button>
+                    <div id="greet-output" class="output"></div>
+                </div>
+            </div>
+
+            <div class="learning-card">
+                <h3>3. Arrays & Loops</h3>
+                <div class="code-example">
+                    <button onclick="demonstrateArrays()">Show Array Operations</button>
+                    <div id="arrays-output" class="output"></div>
+                </div>
+            </div>
+
+            <div class="learning-card">
+                <h3>4. Objects</h3>
+                <div class="code-example">
+                    <button onclick="demonstrateObjects()">Show Object Operations</button>
+                    <div id="objects-output" class="output"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Examples Section -->
+        <section id="interactive">
+            <h2>🎮 Interactive Examples</h2>
+            
+            <div class="learning-card">
+                <h3>Color Changer</h3>
+                <div class="interactive-demo">
+                    <div id="color-box" class="color-demo"></div>
+                    <button onclick="changeColor()">Change Color</button>
+                    <button onclick="resetColor()">Reset</button>
+                </div>
+            </div>
+
+            <div class="learning-card">
+                <h3>Counter App</h3>
+                <div class="interactive-demo">
+                    <div class="counter-display">
+                        <span id="counter-value">0</span>
+                    </div>
+                    <div class="counter-controls">
+                        <button onclick="decrement()">-</button>
+                        <button onclick="increment()">+</button>
+                        <button onclick="resetCounter()">Reset</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="learning-card">
+                <h3>Todo List</h3>
+                <div class="interactive-demo">
+                    <div class="todo-container">
+                        <div class="todo-input-group">
+                            <label for="todo-input">Add a new task:</label>
+                            <input type="text" id="todo-input" placeholder="Add a new task" aria-label="Todo input">
+                            <button onclick="addTodo()">Add</button>
+                        </div>
+                        <ul id="todo-list"></ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mini Projects Section -->
+        <section id="projects">
+            <h2>🏗️ Mini Projects</h2>
+            
+            <div class="learning-card">
+                <h3>Calculator</h3>
+                <div class="calculator">
+                    <div class="calc-display">
+                        <label for="calc-display">Calculator Display:</label>
+                        <input type="text" id="calc-display" readonly aria-label="Calculator display">
+                    </div>
+                    <div class="calc-buttons">
+                        <button onclick="clearDisplay()">C</button>
+                        <button onclick="appendToDisplay('7')">7</button>
+                        <button onclick="appendToDisplay('8')">8</button>
+                        <button onclick="appendToDisplay('9')">9</button>
+                        <button onclick="appendToDisplay('+')">+</button>
+                        <button onclick="appendToDisplay('4')">4</button>
+                        <button onclick="appendToDisplay('5')">5</button>
+                        <button onclick="appendToDisplay('6')">6</button>
+                        <button onclick="appendToDisplay('-')">-</button>
+                        <button onclick="appendToDisplay('1')">1</button>
+                        <button onclick="appendToDisplay('2')">2</button>
+                        <button onclick="appendToDisplay('3')">3</button>
+                        <button onclick="appendToDisplay('*')">×</button>
+                        <button onclick="appendToDisplay('0')">0</button>
+                        <button onclick="appendToDisplay('.')">.</button>
+                        <button onclick="calculate()">=</button>
+                        <button onclick="appendToDisplay('/')">/</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="learning-card">
+                <h3>Password Generator</h3>
+                <div class="password-generator">
+                    <div class="password-display">
+                        <label for="password-output">Generated Password:</label>
+                        <input type="text" id="password-output" readonly aria-label="Password output">
+                        <button onclick="copyPassword()">Copy</button>
+                    </div>
+                    <div class="password-options">
+                        <label>
+                            <input type="checkbox" id="uppercase" checked> Uppercase
+                        </label>
+                        <label>
+                            <input type="checkbox" id="lowercase" checked> Lowercase
+                        </label>
+                        <label>
+                            <input type="checkbox" id="numbers" checked> Numbers
+                        </label>
+                        <label>
+                            <input type="checkbox" id="symbols"> Symbols
+                        </label>
+                    </div>
+                    <div class="length-control">
+                        <label>Length: <span id="length-value">12</span></label>
+                        <label for="length-slider">Password Length:</label>
+                        <input type="range" id="length-slider" min="4" max="32" value="12" aria-label="Password length slider">
+                    </div>
+                    <button onclick="generatePassword()" class="generate-btn">Generate Password</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>🎓 Keep practicing and building! The more you code, the better you become.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
